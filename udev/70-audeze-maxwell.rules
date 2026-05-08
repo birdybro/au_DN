@@ -1,0 +1,4 @@
+# Audeze Maxwell dongle (VID 0x3329 PID 0x4b19) — grant hidraw access to the audio group
+# So Wine, capture tools, and the Linux daemon can talk to /dev/hidrawN without root.
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3329", ATTRS{idProduct}=="4b19", MODE="0660", GROUP="audio"
+SUBSYSTEM=="usb", ATTRS{idVendor}=="3329", ATTRS{idProduct}=="4b19", MODE="0660", GROUP="audio"
